@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+statsmodels
+websockets
+plotly
+streamlit-autorefresh
+pytest
+requests
+requests
+matplotlib
